@@ -1,0 +1,189 @@
+CRITICAL - 2024-07-11 04:45:26 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "$11"
+[Method: GET, Route: order/showCart/$11]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('order/showCart/$11')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('order/showCart/$11')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 04:45:38 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "$11"
+[Method: GET, Route: order/showCart/$11]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('order/showCart/$11')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('order/showCart/$11')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 04:46:23 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "$1"
+[Method: GET, Route: order/showCart/$1]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('order/showCart/$1')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('order/showCart/$1')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 05:37:49 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/668f6f9ab085f]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(57): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', '668f6f9ab085f')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 05:40:55 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/668f7066595c6]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(57): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', '668f7066595c6')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 05:46:42 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f71b314c22]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(58): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f71b314c22')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 05:58:06 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f74609269b]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(58): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f74609269b')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 05:59:41 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f74c87fb1e]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(58): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f74c87fb1e')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 06:00:15 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f74d4d0911]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(58): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f74d4d0911')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 06:00:34 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f74f3cb1b0]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(58): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f74f3cb1b0')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 06:11:38 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f7793b186a]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(61): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f7793b186a')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 06:11:47 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: order/showCart/1/customer_668f77a1c4a2e]
+in APPPATH\Views\cart_view.php on line 7.
+ 1 APPPATH\Views\cart_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(61): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('1', 'customer_668f77a1c4a2e')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 13:04:33 --> ErrorException: Undefined property: Config\App::$sessionExpiration
+[Method: GET, Route: order/form]
+in APPPATH\Filters\SessionExpiration.php on line 17.
+ 1 APPPATH\Filters\SessionExpiration.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: Config\\App::$sessionExpiration', 'C:\\xampp\\htdocs\\FormSession\\app\\Filters\\SessionExpiration.php', 17)
+ 2 SYSTEMPATH\Filters\Filters.php(203): App\Filters\SessionExpiration->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 3 SYSTEMPATH\Filters\Filters.php(184): CodeIgniter\Filters\Filters->runBefore([...])
+ 4 SYSTEMPATH\CodeIgniter.php(481): CodeIgniter\Filters\Filters->run('order/form', 'before')
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 13:04:36 --> ErrorException: Undefined property: Config\App::$sessionExpiration
+[Method: GET, Route: order/showCart/3/customer_668fce935f755]
+in APPPATH\Filters\SessionExpiration.php on line 17.
+ 1 APPPATH\Filters\SessionExpiration.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: Config\\App::$sessionExpiration', 'C:\\xampp\\htdocs\\FormSession\\app\\Filters\\SessionExpiration.php', 17)
+ 2 SYSTEMPATH\Filters\Filters.php(203): App\Filters\SessionExpiration->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 3 SYSTEMPATH\Filters\Filters.php(184): CodeIgniter\Filters\Filters->runBefore([...])
+ 4 SYSTEMPATH\CodeIgniter.php(481): CodeIgniter\Filters\Filters->run('order/showCart/3/customer_668fce935f755', 'before')
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-11 13:05:00 --> ErrorException: Undefined property: Config\App::$sessionExpiration
+[Method: GET, Route: order]
+in APPPATH\Filters\SessionExpiration.php on line 17.
+ 1 APPPATH\Filters\SessionExpiration.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: Config\\App::$sessionExpiration', 'C:\\xampp\\htdocs\\FormSession\\app\\Filters\\SessionExpiration.php', 17)
+ 2 SYSTEMPATH\Filters\Filters.php(203): App\Filters\SessionExpiration->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 3 SYSTEMPATH\Filters\Filters.php(184): CodeIgniter\Filters\Filters->runBefore([...])
+ 4 SYSTEMPATH\CodeIgniter.php(481): CodeIgniter\Filters\Filters->run('order', 'before')
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

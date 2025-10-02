@@ -1,0 +1,26 @@
+CRITICAL - 2024-05-14 06:34:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "prodi/edit_programstudi.php"
+[Method: GET, Route: programstudi-edit/21]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('prodi/edit_programstudi.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('prodi/edit_programstudi.php', [], true)
+ 3 APPPATH\Controllers\Programstudi.php(44): view('prodi/edit_programstudi.php')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Programstudi->edit('21')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Programstudi))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-05-14 07:26:02 --> ErrorException: Undefined variable $prodi
+[Method: GET, Route: programstudi-delete/21]
+in APPPATH\Views\prodi\list_programstudi.php on line 289.
+ 1 APPPATH\Views\prodi\list_programstudi.php(289): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $prodi', 'C:\\xampp\\htdocs\\SiakadCI4\\app\\Views\\prodi\\list_programstudi.php', 289)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\SiakadCI4\\app\\Views\\prodi\\list_programstudi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('prodi/list_programstudi.php', [], true)
+ 5 APPPATH\Controllers\Programstudi.php(51): view('prodi/list_programstudi.php')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Programstudi->delete('21')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Programstudi))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

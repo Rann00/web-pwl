@@ -1,0 +1,42 @@
+CRITICAL - 2024-07-14 07:23:37 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: order/showCart/3/customer_6690da50bedd1]
+in APPPATH\Views\cart_view.php on line 35.
+ 1 APPPATH\Views\cart_view.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 35)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(79): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('3', 'customer_6690da50bedd1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-14 07:23:43 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: order/showCart/3/customer_6690da50bedd1]
+in APPPATH\Views\cart_view.php on line 35.
+ 1 APPPATH\Views\cart_view.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 35)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(79): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('3', 'customer_6690da50bedd1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-07-14 07:24:05 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: order/showCart/3/customer_6690da50bedd1]
+in APPPATH\Views\cart_view.php on line 35.
+ 1 APPPATH\Views\cart_view.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php', 35)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\FormSession\\app\\Views\\cart_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('cart_view', [], true)
+ 5 APPPATH\Controllers\OrderController.php(79): view('cart_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\OrderController->showCart('3', 'customer_6690da50bedd1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\OrderController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
